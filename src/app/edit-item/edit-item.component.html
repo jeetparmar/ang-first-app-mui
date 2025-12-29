@@ -1,0 +1,16 @@
+<mat-card class="card">
+  <h2>Edit Item</h2>
+  <form (submit)="updateItem()">
+    <mat-form-field appearance="outline">
+      <mat-label>Name</mat-label>
+      <input
+        matInput
+        type="text"
+        [(ngModel)]="item.name"
+        name="name"
+        required
+      />
+    </mat-form-field>
+    <button mat-raised-button color="primary" type="submit">Update</button>
+  </form>
+</mat-card>

@@ -1,0 +1,97 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+/* Logo Styling */
+.logo {
+  font-size: 24px;
+  font-weight: 500;
+  margin-left: 20px;
+  flex-grow: 1;
+  letter-spacing: 1px;
+  font-family: "Roboto", sans-serif;
+}
+
+/* Hide the hamburger button by default */
+.hamburger-btns {
+  display: none;
+}
+
+.main-btns {
+  display: block;
+}
+
+.main-content-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: flex-start; /* Align to the top vertically */
+  height: 100%; /* Ensure it takes full height of the parent container */
+  padding-top: 20px; /* Adjust top padding to add space */
+}
+
+/* Show the hamburger button on small screens */
+@media (max-width: 768px) {
+  .hamburger-btns {
+    display: block;
+  }
+  .main-btns {
+    display: none;
+  }
+}
+
+/* Space to push the navigation buttons/icons to the right */
+.spacer {
+  flex: 1 1 auto;
+}
+
+/* Sidenav Styling */
+.sidenav-container {
+  height: 100%;
+  display: flex;
+}
+
+.sidenav {
+  width: 240px;
+  padding-top: 60px; /* For proper alignment */
+  transition: transform 0.3s ease-in-out;
+}
+
+.search-bar {
+  max-width: 300px;
+  margin-left: 10px;
+}
+
+/* Button and icons styling */
+button.mat-icon-button {
+  color: white;
+}
+
+.mat-toolbar {
+  height: 60px;
+}
+
+/* Profile menu items styling */
+mat-menu {
+  min-width: 150px;
+}
+
+.mat-form-field {
+  max-width: 300px;
+  margin-right: 20px;
+  margin-top: -5px;
+}
+
+@media (max-width: 600px) {
+  .search-bar {
+    display: none;
+  }
+  .logo {
+    font-size: 20px;
+  }
+  .sidenav {
+    width: 200px;
+  }
+}
